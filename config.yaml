@@ -1,0 +1,9 @@
+
+permissions:
+  - read
+  - write
+  - execute
+  - delete
+  - admin
+  - create
+
